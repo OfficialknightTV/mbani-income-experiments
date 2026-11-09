@@ -18,3 +18,10 @@ The first package metadata lookup timed out. A later metadata read returned vers
 ## Proposed deliverable for a matching buyer
 
 **US$50 for one responsive static page** using buyer-supplied copy and branding, up to four sections, with mobile and desktop checks, one revision within scope, and source handoff. A simple approved contact link can be included. Hosting, forms, CMS integration and the delivery date require a separate agreement. This is an unsent offer, and no buyer has accepted it.
+
+### Native WordPress fallback
+
+On November 9 the re-opened hosted Playground showed its controls, but the JavaScript bundle failed with an incomplete HTTP response and the inner frame stayed on Loading. The separate native fallback used official PHP and WordPress package sources. The SQLite integration and Kadence Theme archives downloaded and extracted. PHP, WordPress core, and Kadence Blocks had partial ZIP files when the scoped download was stopped. No PHP runtime or WordPress installation was started. The partially downloaded archives and temporary test files remain outside this repository.
+
+- [Official PHP for Windows downloads](https://www.php.net/downloads.php?os=windows)
+- [WordPress SQLite integration](https://wordpress.org/plugins/sqlite-database-integration/)

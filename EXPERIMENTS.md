@@ -41,3 +41,8 @@ The [November 5 checkpoint](archive/continuation-2026-11-05.md) and [November 9 
 - The local WordPress Playground install timed out on a dependency. The hosted site failed to load modules over HTTP/2, and an isolated HTTP/1.1 browser reached the Playground controls. The actual Gutenberg and Kadence result is unverified.
 - RSL's [original buyer listing](https://jobs.wordpress.net/job/wordpress-website-developer-18/) still showed the project brief and direct application route when read on November 9. The buyer asks for completed WordPress examples and Kadence experience. No outreach or acceptance.
 - Additional non-Python listings screened. The [presentation job](https://www.freelancer.pk/projects/content-creation/powerpoint-designer-needed-corporate) was already in progress. The [website design brief](https://www.reddit.com/r/DesignJobs/comments/1xmee30/hiring_webuxui_designer_for_bar_100500/) explicitly forbids AI work. Neither was pursued.
+
+## Native WordPress fallback
+
+- The existing Playground session never rendered the seeded homepage. The console showed a truncated JavaScript response. Tried official native PHP and WordPress downloads. SQLite and the Kadence Theme archives completed, while three required archives remained partial. Stopped the isolated download and retained the verified standalone HTML sample. [Test notes](archive/wordpress-kadence-sample/README.md#native-wordpress-fallback)
+- Rechecked the [official WordPress Jobs board](https://jobs.wordpress.net/). Outside the RSL brief, the project listing was an extensive migration involving custom CMS, certification and learning-system work. It did not match the one-page HTML offer.
