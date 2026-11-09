@@ -1,0 +1,76 @@
+{
+  "data": "synthetic",
+  "checks_passed": 5,
+  "cases": {
+    "complete": {
+      "status": "ready",
+      "record": {
+        "bol_number": "DEMO-472",
+        "ship_date": "2026-11-09",
+        "shipper": "Fictional Shipping Co",
+        "consignee": "Fictional Receiving Co",
+        "total_pieces": 24
+      },
+      "issues": []
+    },
+    "missing": {
+      "status": "review",
+      "record": {
+        "bol_number": "DEMO-472",
+        "ship_date": "2026-11-09",
+        "shipper": "Fictional Shipping Co",
+        "consignee": "Fictional Receiving Co"
+      },
+      "issues": [
+        {
+          "field": "total_pieces",
+          "reason": "missing"
+        }
+      ]
+    },
+    "conflict": {
+      "status": "review",
+      "record": {
+        "bol_number": "DEMO-472",
+        "ship_date": "2026-11-09",
+        "shipper": "Fictional Shipping Co",
+        "consignee": "Fictional Receiving Co"
+      },
+      "issues": [
+        {
+          "field": "total_pieces",
+          "reason": "conflicting_values"
+        }
+      ]
+    },
+    "invalid": {
+      "status": "review",
+      "record": {
+        "bol_number": "DEMO-472",
+        "shipper": "Fictional Shipping Co",
+        "consignee": "Fictional Receiving Co"
+      },
+      "issues": [
+        {
+          "field": "ship_date",
+          "reason": "invalid_format_or_value"
+        },
+        {
+          "field": "total_pieces",
+          "reason": "invalid_format_or_value"
+        }
+      ]
+    },
+    "duplicate": {
+      "status": "ready",
+      "record": {
+        "bol_number": "DEMO-472",
+        "ship_date": "2026-11-09",
+        "shipper": "Fictional Shipping Co",
+        "consignee": "Fictional Receiving Co",
+        "total_pieces": 24
+      },
+      "issues": []
+    }
+  }
+}

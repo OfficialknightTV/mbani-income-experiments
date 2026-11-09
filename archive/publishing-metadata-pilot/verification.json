@@ -1,0 +1,45 @@
+{
+  "inputs": "fictional XML",
+  "files_checked": 5,
+  "rows": [
+    {
+      "file": "good.xml",
+      "title": "An illustrated title",
+      "doi": "10.0000/fictional.1",
+      "issues": []
+    },
+    {
+      "file": "missing.xml",
+      "title": "",
+      "doi": "",
+      "issues": [
+        "missing_title",
+        "missing_doi"
+      ]
+    },
+    {
+      "file": "repeat-1.xml",
+      "title": "Fictional study A",
+      "doi": "10.0000/fictional.2",
+      "issues": [
+        "repeated_doi_in_batch"
+      ]
+    },
+    {
+      "file": "repeat-2.xml",
+      "title": "Fictional study B",
+      "doi": "10.0000/FICTIONAL.2",
+      "issues": [
+        "repeated_doi_in_batch"
+      ]
+    },
+    {
+      "file": "broken.xml",
+      "title": "",
+      "doi": "",
+      "issues": [
+        "malformed_xml"
+      ]
+    }
+  ]
+}

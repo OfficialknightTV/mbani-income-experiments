@@ -1,0 +1,7 @@
+{
+  "name": "mbani-n8n-reliability-sample",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "verify": "node verify-n8n.mjs"},
+  "engines": {"node": ">=24"}
+}

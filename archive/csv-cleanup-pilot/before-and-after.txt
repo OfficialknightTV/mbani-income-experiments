@@ -1,0 +1,21 @@
+INPUT (six fictional rows)
+sku,description,category
+0001, Anchor ,Hardware
+0001,Anchor,Hardware
+0002,Hinge,Hardware
+0002,Hinge,Fixtures
+, Bolt ,Hardware
+0003,"Nuts, pack of 6",Hardware
+
+CLEAN
+sku,description,category
+0001,Anchor,Hardware
+0003,"Nuts, pack of 6",Hardware
+
+REVIEW
+sku,description,category,line,reason
+,Bolt,Hardware,6,missing_sku
+0002,Hinge,Hardware,4,conflicting_sku
+0002,Hinge,Fixtures,5,conflicting_sku
+
+Reconciled: 2 clean + 3 review + 1 duplicate = 6 input rows

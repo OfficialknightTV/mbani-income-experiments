@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-11-04T18:42:51.6499097Z",
+  "verification_scope": "Public unauthenticated read-only MCP protocol and live Kaggle data checks. Does not verify OAuth, signed-in ChatGPT use, QuickBooks, paid client work, or buyer interest.",
+  "result": {
+    "status": "PASS",
+    "endpoint": "https://kaggle-chatgpt-mcp.muhammadokouya.workers.dev/mcp",
+    "protocol": "2025-06-18",
+    "tools": 4,
+    "checks": [
+      "initialize",
+      "tool discovery and read-only annotations",
+      "invalid input rejection",
+      "live dataset search",
+      "live dataset details",
+      "live file listing",
+      "live CSV preview"
+    ]
+  }
+}
