@@ -132,3 +132,44 @@ The user authorized sending this message and asked to skip repeated permission r
 
 - Merveille authorized sending all prepared outreach emails. Gmail showed that this was the only remaining task draft. Sent the US$50 filing webhook regression check to [email omitted] on 9 November 2026 at 10:20 SAST. Gmail verified exactly one Sent message ([private reference omitted], thread [private reference omitted]) and zero matching drafts. The price and scope are proposed, pending a buyer response.
 - Briskyn and B2K were already sent. The RumoCodula address previously bounced, so it was not retried.
+
+## Frontend and tutorial enquiries sent
+
+Merveille authorized sending emails automatically for leads with verified fit, an invited email route, and tested evidence. Both recipient addresses were listed in the respective briefs. Domain mail routing resolved, the exact recipient search found no existing correspondence, and the exact post-send search verified one Sent message each. No matching buyer reply or delivery failure surfaced on the initial read. Contract terms, buyer acceptance, and payment are unconfirmed.
+
+### SO Design Online
+
+Source [project-based Frontend Developer application](https://sodesign.online/careers/). The attached [fictional mobile screenshot](output/playwright/alder-field-mobile.png) is the first layout version and matches the sample referenced in the message.
+
+**Subject** — Frontend Developer | $50 responsive page pilot
+
+> Hi SO Design Online team,
+>
+> I saw your project-based Frontend Developer listing and its focus on responsive service pages. If you have a small page in your queue, I can turn approved copy and branding into one responsive HTML/CSS page for US$50. I would hand over the source and mobile and desktop checks, with one revision within the agreed scope.
+>
+> The attached screenshot is a fictional consulting homepage I built as an AI-assisted sample. I tested it at 390 and 1280 pixels. The layout adapted to both widths, and the contact link navigated to its intended section. For this pilot I would deliver standalone source. If you need it inside an existing WordPress theme, we can review the theme and access before agreeing to the work.
+>
+> Do you have a page that would fit? A brief and target deadline would be enough to scope it in writing.
+>
+> Merveille Mbani
+
+### TryQA
+
+Source [official paid contributor call](https://tryqa.com/write-for-us/). The [form demo and browser test](form-lead-pilot/README.md) passed before sending. The publisher specifies payment on publication and gives no public fee. No article was submitted.
+
+**Subject** — Tutorial outline | Test a website lead form end to end with Playwright
+
+> Hi TryQA team,
+>
+> Would you consider a paid tutorial of about 1,200–1,500 words titled “Test a website lead form end to end with Playwright”?
+>
+> Proposed outline
+> 1. Run a small local HTML form with a fictional lead destination.
+> 2. Check layout at mobile and desktop widths and reach the first field with the keyboard.
+> 3. Submit a fictional lead from Chromium, check the HTTP 201 response, and verify the stored field values against its receipt ID.
+> 4. Verify invalid email and unsupported JSON are rejected without creating extra leads.
+> 5. Reproduce the checks from the command line and interpret common failures.
+>
+> The local fixture and browser checks already work. The article would include the original example, reproducible commands, and screenshots. I used Codex to assist with the fixture and tests and would disclose its use in preparing the article. Does that fit your editorial policy, and what fee would apply if this tutorial is published?
+>
+> Merveille Mbani

@@ -78,3 +78,10 @@ Verify the requested file format and access before quoting. For website builds, 
 I can start with a US$50 pilot for one existing website form and one lead destination in your current tools. Once we confirm your site platform, destination, and test access, I can map the fields, send a fictional test lead, verify that it arrives with the correct values, and document how to repeat the check. I can share a responsive website sample and a separate webhook demo. I use AI-assisted development and verify the result with test data. What form and lead tool would you like to connect first?
 
 The buyer has invited offers and has not agreed to this price or scope. A full email sequence, segmentation, and reporting would need separate scoping. Recheck free application access before submission.
+
+[Working form sample and browser results](archive/form-lead-pilot/README.md). The demo verified delivery to a local destination using fictional data. A fresh listing read still directed all applications through Twine. No public application email was listed.
+
+## Sent enquiries
+
+- Sent [SO Design Online](https://sodesign.online/careers/) an enquiry about a proposed US$50 responsive page pilot with a fictional mobile screenshot attached. Gmail Sent was verified. The studio has not confirmed a project or price.
+- [TryQA](https://tryqa.com/write-for-us/) was sent an outline for a Playwright form testing tutorial based on the working sample. Gmail Sent was verified. The message asks about AI assistance and the fee before any article is submitted. Payment depends on editorial approval and publication.
