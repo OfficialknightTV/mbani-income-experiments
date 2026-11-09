@@ -68,3 +68,13 @@ Use these starting quotes for a brief with matching inputs and an agreed finish 
 | US$15 | One short document or one CSV with a written formatting brief | Editable Word template with PDF preview, or cleaned CSV with exceptions |
 
 Verify the requested file format and access before quoting. For website builds, quote hosting, live form handling, analytics, and CMS access separately when requested. Use the tested HTML and CSV examples where relevant. Keep sourcing across categories when a platform requires payment or an application is no longer open.
+
+## Twine website form lead
+
+[The buyer's brief](https://www.twine.net/projects/b9uvf0-searching-marketing-automation-specialist-for-web-design-marketing-automation-specialist-remote-job) asks for website lead capture and follow-up automation. It was open to offers and displayed free application access when checked. [Twine requires a signed-in account and limits free applications.](https://help.twine.net/en/article/why-cant-i-apply-to-a-job-on-twine-13aguem/)
+
+**Unsent proposal**
+
+I can start with a US$50 pilot for one existing website form and one lead destination in your current tools. Once we confirm your site platform, destination, and test access, I can map the fields, send a fictional test lead, verify that it arrives with the correct values, and document how to repeat the check. I can share a responsive website sample and a separate webhook demo. I use AI-assisted development and verify the result with test data. What form and lead tool would you like to connect first?
+
+The buyer has invited offers and has not agreed to this price or scope. A full email sequence, segmentation, and reporting would need separate scoping. Recheck free application access before submission.
