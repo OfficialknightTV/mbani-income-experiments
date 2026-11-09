@@ -67,3 +67,8 @@ The [November 5 checkpoint](archive/continuation-2026-11-05.md) and [November 9 
 - [SO Design Online's careers page](https://sodesign.online/careers/) solicits emailed applications for project-based frontend work. Sent one US$50 pilot offer with the tested fictional site screenshot. Gmail returned a Sent label and an exact Sent search found one match. Current assignment and buyer acceptance are unconfirmed.
 - [TryQA's contributor call](https://tryqa.com/write-for-us/) solicits email outlines and offers payment after publication. Sent one outline tied to the tested form sample, with AI assistance disclosed and a fee enquiry. Gmail returned a Sent label and an exact Sent search found one match. Editorial acceptance, price, and payment are unconfirmed.
 - Twine's buyer was still reviewing applications and accepts them in-platform. Kept the pitch in the queue for that route. No bid or spend.
+
+## Revised website sample
+
+- Merveille asked to use the MBANI umbrella website as the design reference. Verified the [exact GitHub source](https://github.com/MBANI-Ecosystem/mbani-core/tree/36ae0038a91383a3b6543fca6bc40098e3689374/umbrella-web). Rebuilt the fictional portfolio sample around the split hero, black and silver palette, original route drawing, and numbered handoff. The original screenshots remain the evidence for the first outreach email.
+- Direct file navigation was blocked by Playwright. The local HTTP run passed responsive and keyboard checks at four widths. [Revised page, screenshots, and test notes](archive/wordpress-kadence-sample/README.md#revised-portfolio-sample).

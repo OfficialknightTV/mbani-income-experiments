@@ -34,7 +34,7 @@ Check genuine responses from the three sent enquiries. Agree on inputs, deadline
 
 ## Website sample for future leads
 
-[Open the sample and its test results](archive/wordpress-kadence-sample/README.md). Use the verified standalone HTML as evidence for one-page HTML/CSS work. Before approaching RSL with Kadence evidence, confirm the actual WordPress render and block editor.
+[Open the revised sample and its test results](archive/wordpress-kadence-sample/README.md#revised-portfolio-sample). Use the MBANI umbrella-inspired standalone HTML as evidence for one-page HTML/CSS work. Before approaching RSL with Kadence evidence, confirm the actual WordPress render and block editor.
 
 ## Paid tutorial lead
 

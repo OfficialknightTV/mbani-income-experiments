@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:,">
+  <title>Alder Field Advisory | Strategy and operations</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #000;
+      --white: #f5f5f5;
+      --silver: #b9bbbd;
+      --rule: #3e4042;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--ink); color: var(--white); }
+    ::selection { background: var(--silver); color: var(--ink); }
+    a { color: inherit; text-underline-offset: .3em; }
+    :focus-visible { outline: 2px solid var(--white); outline-offset: 5px; }
+    p { margin: 0; }
+    .wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+    .micro { font: 600 .68rem/1.55 ui-monospace, Consolas, monospace; letter-spacing: .17em; text-transform: uppercase; color: var(--silver); }
+    .skip { position: absolute; top: 1rem; left: 1rem; translate: 0 -200%; z-index: 2; padding: .6rem; background: var(--white); color: var(--ink); }
+    .skip:focus { translate: 0; outline-color: var(--silver); }
+    .masthead { border-bottom: 1px solid var(--rule); }
+    .masthead .wrap, .foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .masthead .wrap { min-height: 72px; }
+    .identity { display: flex; align-items: center; gap: .65rem; text-decoration: none; }
+    .identity svg { width: 31px; height: 31px; flex: none; }
+    .identity strong { display: block; font-size: .88rem; letter-spacing: .12em; }
+    .identity small { display: block; font-size: .6rem; color: var(--silver); letter-spacing: .18em; }
+    .masthead nav { display: flex; gap: clamp(.9rem, 3vw, 2.6rem); }
+    .masthead nav a { min-height: 44px; display: grid; align-items: center; text-decoration: none; color: var(--silver); font-size: .82rem; }
+    .masthead nav a:hover { color: var(--white); text-decoration: underline; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 7vw, 6rem); padding-block: clamp(3.8rem, 8vw, 7rem); }
+    .hero .micro { display: flex; align-items: center; gap: .8rem; }
+    .hero .micro::before { content: ''; width: 23px; border-top: 1px solid var(--silver); }
+    h1, h2, h3 { margin: 0; }
+    h1 { margin: 1.5rem 0; font-size: clamp(3.5rem, 6.8vw, 6.6rem); line-height: .93; letter-spacing: -.075em; font-weight: 630; }
+    h1 span { display: block; color: var(--silver); }
+    .intro, .stage p, .brief p { color: var(--silver); line-height: 1.65; }
+    .intro { max-width: 39ch; font-size: clamp(1rem, 1.6vw, 1.2rem); }
+    .primary { display: inline-flex; align-items: center; gap: 1.1rem; margin-top: 1.8rem; min-height: 48px; padding: .65rem 1rem; background: var(--white); color: var(--ink); font-weight: 700; font-size: .88rem; text-decoration: none; }
+    .primary:hover { background: var(--silver); }
+    .figure { margin: 0; padding: 0 0 0 clamp(1.2rem, 3vw, 2.2rem); border-left: 1px solid var(--rule); }
+    .figure svg { display: block; width: 100%; height: auto; margin-block: .8rem; }
+    .figure figcaption { display: flex; justify-content: space-between; gap: .6rem; padding-top: .85rem; border-top: 1px solid var(--rule); }
+    .stages, .brief { border-top: 1px solid var(--rule); padding-block: clamp(2.4rem, 5vw, 4.25rem); }
+    .section-title { margin: .5rem 0 1.5rem; font-size: clamp(2rem, 4.3vw, 3.65rem); line-height: 1.05; letter-spacing: -.055em; font-weight: 620; }
+    .stage-list { padding: 0; margin: 0; list-style: none; }
+    .stage { display: grid; grid-template-columns: 3rem minmax(0, .78fr) minmax(0, 1.25fr); align-items: baseline; gap: .8rem; padding-block: 1.1rem; border-top: 1px solid var(--rule); }
+    .stage h3 { font-size: clamp(1.3rem, 2.5vw, 1.9rem); font-weight: 580; letter-spacing: -.045em; }
+    .brief { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 2rem; }
+    .brief .section-title { margin-bottom: 0; }
+    .brief details { padding-block: .85rem; border-block: 1px solid var(--rule); align-self: center; }
+    .brief summary { min-height: 44px; padding: .55rem 0; cursor: pointer; font-weight: 650; }
+    .brief details p { padding-bottom: .6rem; }
+    .foot { border-top: 1px solid var(--rule); min-height: 72px; }
+    .foot a { min-height: 44px; display: grid; align-items: center; white-space: nowrap; }
+    @media (max-width: 760px) {
+      .wrap { width: calc(100% - 36px); }
+      .hero, .brief { grid-template-columns: 1fr; gap: 2rem; }
+      .hero { padding-block: 2.8rem 2.5rem; }
+      h1 { font-size: clamp(3.1rem, 12vw, 5.5rem); }
+      .figure { padding: 1rem 0 0; border: 0; border-top: 1px solid var(--rule); }
+      .figure svg { max-height: 290px; }
+      .stage { grid-template-columns: 2.2rem minmax(0, 1fr); gap: .35rem .5rem; }
+      .stage p { grid-column: 2; }
+    }
+    @media (max-width: 355px) {
+      .masthead nav { gap: .65rem; }
+      .masthead nav a { font-size: .76rem; }
+      .identity strong { font-size: .77rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="identity" href="#top" aria-label="Alder Field Advisory home">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" aria-hidden="true">
+          <path d="M3 26 15 5l12 21M8 26l7-12 7 12M14 26h17" stroke-width="1.25"/>
+          <circle cx="26" cy="7" r="2" fill="currentColor" stroke="none"/>
+        </svg>
+        <span><strong>ALDER FIELD</strong><small>ADVISORY</small></span>
+      </a>
+      <nav aria-label="Main navigation"><a href="#method">Method</a><a href="#brief">Project brief</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" aria-labelledby="headline">
+      <div>
+        <p class="micro">Strategy &amp; operations / Fictional study</p>
+        <h1 id="headline">Make the call.<span>Make it stick.</span></h1>
+        <p class="intro">Turn a difficult decision into a plan your team can own, deliver, and revise as the facts change.</p>
+        <a class="primary" href="#method">Explore the method <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="figure">
+        <p class="micro">Plate 01 / The decision route</p>
+        <svg viewBox="0 0 440 245" role="img" aria-label="A route rising through three marked points: Priorities, Operations and Delivery.">
+          <defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0v22" fill="none" stroke="#242628" stroke-width="1"/></pattern></defs>
+          <rect x="1" y="1" width="438" height="243" fill="url(#grid)" stroke="#3e4042"/>
+          <g fill="none" stroke="#484b4f">
+            <path d="M25 202C89 197 84 113 161 112s72-55 131-54 74-31 119-34"/>
+            <path d="M25 218c77-4 75-80 137-87s85-54 138-55 73-29 111-31"/>
+            <path d="M25 231c93-7 86-71 141-80s81-57 136-56 76-26 109-30"/>
+            <path d="M26 177c54-1 52-87 135-85s75-51 136-51 73-29 114-27"/>
+          </g>
+          <path d="M70 178h88l58-57h80l67-66" fill="none" stroke="#e4e4e2" stroke-width="2" stroke-dasharray="5 6"/>
+          <g fill="#000" stroke="#f5f5f5" stroke-width="1.5">
+            <circle cx="70" cy="178" r="11"/><circle cx="216" cy="121" r="11"/><circle cx="363" cy="55" r="11"/>
+          </g>
+          <g fill="#f5f5f5"><circle cx="70" cy="178" r="3"/><circle cx="216" cy="121" r="3"/><circle cx="363" cy="55" r="3"/></g>
+          <g fill="#f5f5f5" font-size="13" font-family="Consolas, monospace" font-weight="700" paint-order="stroke" stroke="#000" stroke-width="4">
+            <text x="53" y="208">01</text><text x="196" y="150">02</text><text x="380" y="60">03</text>
+          </g>
+        </svg>
+        <figcaption class="micro"><span>Priorities / Operations / Delivery</span><span>AF–01</span></figcaption>
+      </figure>
+    </section>
+    <section class="stages" id="method" aria-labelledby="method-title">
+      <p class="micro">01 / Advisory method</p>
+      <h2 class="section-title" id="method-title">Three decisions. One handoff.</h2>
+      <ol class="stage-list" role="list">
+        <li class="stage"><span class="micro" aria-hidden="true">01</span><h3>Priorities</h3><p>Choose the decision that matters now and write down what can wait.</p></li>
+        <li class="stage"><span class="micro" aria-hidden="true">02</span><h3>Operations</h3><p>Assign owners, clarify dependencies, and remove unnecessary handoffs.</p></li>
+        <li class="stage"><span class="micro" aria-hidden="true">03</span><h3>Delivery</h3><p>Set the first milestone and agree on what would change the plan.</p></li>
+      </ol>
+    </section>
+    <section class="brief" id="brief" aria-labelledby="brief-title">
+      <div><p class="micro">02 / Project intake</p><h2 class="section-title" id="brief-title">Start with one question.</h2></div>
+      <details><summary>View a sample project brief</summary><p>What decision is stuck, who needs to make it, and what must happen by the deadline? Include any constraints the team already knows.</p></details>
+    </section>
+  </main>
+  <footer class="wrap foot micro"><span>Alder Field / Fictional portfolio study</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
