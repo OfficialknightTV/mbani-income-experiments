@@ -34,3 +34,10 @@ Status as of **November 9, 2026**. This log separates technical checks, buyer ac
 5. Record payout separately from delivery. Upwork reviews, Gumroad orders and balances each establish different stages.
 
 The [November 5 checkpoint](archive/continuation-2026-11-05.md) and [November 9 checkpoint](archive/continuation-2026-11-09.md) retain the detailed historical evidence.
+
+## Website sample follow-up
+
+- Built a fictional consulting [homepage](archive/wordpress-kadence-sample/preview.html) and a [WordPress Playground blueprint](archive/wordpress-kadence-sample/blueprint.json) for the same content. The static page passed desktop and mobile layout checks and its contact jump worked. [Test details and screenshots](archive/wordpress-kadence-sample/README.md)
+- The local WordPress Playground install timed out on a dependency. The hosted site failed to load modules over HTTP/2, and an isolated HTTP/1.1 browser reached the Playground controls. The actual Gutenberg and Kadence result is unverified.
+- RSL's [original buyer listing](https://jobs.wordpress.net/job/wordpress-website-developer-18/) still showed the project brief and direct application route when read on November 9. The buyer asks for completed WordPress examples and Kadence experience. No outreach or acceptance.
+- Additional non-Python listings screened. The [presentation job](https://www.freelancer.pk/projects/content-creation/powerpoint-designer-needed-corporate) was already in progress. The [website design brief](https://www.reddit.com/r/DesignJobs/comments/1xmee30/hiring_webuxui_designer_for_bar_100500/) explicitly forbids AI work. Neither was pursued.

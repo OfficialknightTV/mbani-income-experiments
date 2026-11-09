@@ -1,0 +1,42 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "siteOptions": {
+    "blogname": "Alder Field Advisory",
+    "blogdescription": "Fictional consulting demo"
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "kadence"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "kadence-blocks"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire '/wordpress/wp-load.php';\nrequire_once ABSPATH . 'wp-admin/includes/plugin.php';\nif (!is_plugin_active('kadence-blocks/kadence-blocks.php')) {\n    throw new RuntimeException('Kadence Blocks is not active.');\n}\nif (get_stylesheet() !== 'kadence') {\n    throw new RuntimeException('Kadence is not the active theme.');\n}\n$page_id = wp_insert_post(array(\n    'post_title' => 'Alder Field Advisory',\n    'post_name' => 'alder-field-advisory',\n    'post_status' => 'publish',\n    'post_type' => 'page',\n    'post_content' => <<<'MBANI_BLOCKS'\n<!-- wp:group {\"className\":\"sample-home\"} -->\n<div class=\"wp-block-group sample-home\">\n<!-- wp:group {\"className\":\"sample-hero\"} -->\n<div class=\"wp-block-group sample-hero\">\n<!-- wp:paragraph {\"className\":\"sample-kicker\"} -->\n<p class=\"sample-kicker\">ALDER FIELD ADVISORY / DEMONSTRATION</p>\n<!-- /wp:paragraph -->\n<!-- wp:heading {\"level\":1} -->\n<h1 class=\"wp-block-heading\">Make the next decision a clear one.</h1>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>Fictional strategy and operations consulting for growing teams. Turn a complex question into a practical plan your team can use.</p>\n<!-- /wp:paragraph -->\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"#contact\">See the next step</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n</div>\n<!-- /wp:group -->\n<!-- wp:group {\"className\":\"sample-services\"} -->\n<div class=\"wp-block-group sample-services\">\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Where we help</h2>\n<!-- /wp:heading -->\n<!-- wp:columns -->\n<div class=\"wp-block-columns\"><!-- wp:column -->\n<div class=\"wp-block-column\"><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Priorities</h3>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>Decide what matters now, what can wait, and who owns each next step.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column -->\n<!-- wp:column -->\n<div class=\"wp-block-column\"><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Operations</h3>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>Make handoffs clearer and remove repeated work from everyday processes.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column -->\n<!-- wp:column -->\n<div class=\"wp-block-column\"><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Delivery</h3>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>Set a review rhythm so the plan stays useful as conditions change.</p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns -->\n</div>\n<!-- /wp:group -->\n<!-- wp:group {\"anchor\":\"contact\",\"className\":\"sample-contact\"} -->\n<div class=\"wp-block-group sample-contact\" id=\"contact\">\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Start with one question.</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>This fictional sample shows the layout and handoff. The contact section can be connected to an approved form after access and scope are agreed.</p>\n<!-- /wp:paragraph -->\n</div>\n<!-- /wp:group -->\n</div>\n<!-- /wp:group -->\nMBANI_BLOCKS\n), true);\nif (is_wp_error($page_id)) {\n    throw new RuntimeException($page_id->get_error_message());\n}\nupdate_option('show_on_front', 'page');\nupdate_option('page_on_front', $page_id);\n$result = wp_update_custom_css_post(<<<'MBANI_CSS'\nbody.home .entry-header { display: none; }\n.sample-home { margin: 0 auto; max-width: 1080px; color: #172e2a; }\n.sample-hero { padding: clamp(2rem, 7vw, 5rem); background: #102f2a; color: #fff; border-radius: 1.25rem; }\n.sample-home .sample-hero h1 { color: #fff; font-size: clamp(2.3rem, 6vw, 4.25rem); line-height: 1.08; max-width: 15ch; margin: .5em 0 .35em; }\n.sample-hero p { max-width: 52ch; }\n.sample-hero .sample-kicker { color: #bbdfcc; font-size: .76rem; font-weight: 700; letter-spacing: .13em; }\n.sample-home .sample-hero .wp-block-button__link { background: #b5e7cb; color: #142e27; font-weight: 700; border-radius: .45rem; }\n.sample-home .sample-hero a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }\n.sample-services, .sample-contact { margin-top: 2.5rem; }\n.sample-services .wp-block-column { border: 1px solid #ccdfd5; padding: 1.5rem; border-radius: .8rem; background: #f0f6f2; }\n.sample-home .sample-contact { background: #e6f1ea; border-radius: .8rem; padding: clamp(1.5rem, 5vw, 3rem); }\n.sample-contact p { max-width: 65ch; }\n\nMBANI_CSS\n);\nif (is_wp_error($result)) {\n    throw new RuntimeException($result->get_error_message());\n}\n"
+    }
+  ]
+}

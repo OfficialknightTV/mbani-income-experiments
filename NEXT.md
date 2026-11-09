@@ -31,3 +31,7 @@ The [US$15 CSV service](archive/project-catalog-csv-cleanup-draft.md) covers one
 ## Follow-up
 
 Check genuine responses from the three sent enquiries. Agree on inputs, deadline and acceptance criteria before delivery. Keep searching for one-page website builds, template formatting, presentation cleanup, spreadsheet transformations and other work that can be delivered without personal participation in a study or shift. Preserve every material attempt and its outcome in the experiment log.
+
+## Website sample for future leads
+
+[Open the sample and its test results](archive/wordpress-kadence-sample/README.md). Use the verified standalone HTML as evidence for one-page HTML/CSS work. Before approaching RSL with Kadence evidence, confirm the actual WordPress render and block editor.
