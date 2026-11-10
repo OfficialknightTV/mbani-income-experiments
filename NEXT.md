@@ -91,3 +91,11 @@ The buyer has invited offers and has not agreed to this price or scope. A full e
 - Sent [Manicule](https://www.ycombinator.com/companies/manicule/jobs/ZyuOu4J-freelance-technical-content-writer) the [Kaggle MCP writing sample](archive/manicule-mcp-writing-sample.md) and asked for a paid outline trial that can be completed from written inputs. Shortlisted candidates may receive a paid trial. The advertised ceiling for a full article is US$400, subject to scope and agreement.
 - Sent [AUQ](https://auq.io/careers/technical-content-writer-dev-experience-ocr-experience-freelance/) a scoped editing enquiry at its advertised US$50 starting rate with the same relevant sample. Its dated listing remains in its careers index. An active assignment and price remain unconfirmed.
 - Sent [Screeps](https://docs.screeps.com/contributed/rules.html) a [tested JavaScript sample](archive/screeps-energy-role/README.md) about an upgrader's energy decisions. The published route offers US$50 on publication. Await confirmation of topic and AI assistance before writing or submitting a full guide.
+
+## Make inventory sync lead
+
+[The buyer's Make Community thread](https://community.make.com/t/looking-for-a-make-com-expert-to-automate-e-commerce-orders-and-inventory-management/119371) requests public questions and gives no posted budget. The buyer has yet to confirm a pilot. The existing [webhook replay sample](archive/filings-webhook-pilot/offer-draft.md) verifies behavior with fictional local data. A staging test in Make would require written scope, approved test access, and one example of each event type.
+
+**Unsent forum reply**
+
+Which system should be allowed to write stock, and can that system associate a stock change with the originating order ID? For a US$50 staging check, I can test one order path with two cases. The first repeats an order ID and checks for a single stock change. The second simulates a response failure after the stock update and checks whether a retry changes stock again. I would return before-and-after quantities and an exception log. I have a local AI-assisted webhook replay sample and can share it. Would that first check fit the scope and budget you have in mind?
