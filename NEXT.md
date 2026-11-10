@@ -85,3 +85,4 @@ The buyer has invited offers and has not agreed to this price or scope. A full e
 
 - Sent [SO Design Online](https://sodesign.online/careers/) an enquiry about a proposed US$50 responsive page pilot with a fictional mobile screenshot attached. Gmail Sent was verified. The studio has not confirmed a project or price.
 - [TryQA](https://tryqa.com/write-for-us/) was sent an outline for a Playwright form testing tutorial based on the working sample. Gmail Sent was verified. The message asks about AI assistance and the fee before any article is submitted. Payment depends on editorial approval and publication.
+- Sent [Taufix Digital](https://taufixdigital.com/careers) a US$50 standalone landing-page offer with the revised Alder Field screenshot. Gmail Sent was verified. Its freelancer intake is open for current or upcoming needs. A specific project and payment remain unconfirmed.
