@@ -75,3 +75,23 @@ The seven public Kaggle MCP verification checks passed again before sending. The
 > I used Codex to assist with the example, tests, and excerpt. Is that acceptable for contributed articles, and would you consider this topic for the US$50 payment option listed in your contributor rules? The full guide would document the exact local test commands and distinguish the mode decision from live game behavior.
 >
 > Merveille Mbani
+
+## The Contrapuntal
+
+[Official visual essay call](https://thecontrapuntal.com/disappearances-call-for-submissions/). The [timeline panel and source notes](district-six-visual-pitch/README.md) were inspected before sending. The email disclosed Codex assistance. One exact Sent match was verified. Editorial selection and payment are unconfirmed.
+
+**Subject** — Pitch — Visual Essay — Who can open a memory map?
+
+> Hi The Contrapuntal editors,
+>
+> For Disappearances, I propose a 12–14-panel visual essay on how people kept District Six legible after forced removals. I would start with the museum’s 1994 Streets exhibition, where original street signs hung beside a map, and then follow the St. Mark’s project as it brought digitised parish records and interviews into an interactive memorial.
+>
+> The essay would ask what changes when a memory map moves from a room to a browser. I checked the museum’s St. Mark’s page in Chromium. At 390 pixels it showed a small-screen notice and hid the embedded map frame. At 1280 pixels it showed the frame. That gives the piece a concrete way to discuss how an interface shapes access to a community’s record.
+>
+> The attached original timeline panel is a sample of the proposed format. The essay would use captioned diagrams and source links, with permission sought for any archival material beyond the documented public sources. I used Codex to assist with the source comparison, diagram, and draft. Would this approach fit your editorial policy and the €200 visual essay commission?
+>
+> District Six Museum sources
+> https://www.districtsix.co.za/project/streets-retracing-district-six/
+> https://www.districtsix.co.za/st-marks-memory-mapping-project/
+>
+> Merveille Mbani

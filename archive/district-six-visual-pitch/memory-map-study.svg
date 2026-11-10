@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="title desc">
+  <title id="title">Who can open a memory map?</title>
+  <desc id="desc">A visual study of two District Six memory projects. In 1994, original street signs and a floor map anchored the museum's inaugural exhibition. From 2016 through 2019, the St. Mark's project worked with digitised parish records and interviews to create an interactive memorial. The diagram presents sources and dates, without plotting locations.</desc>
+  <rect width="960" height="600" fill="#0d0d0e"/>
+  <g font-family="Consolas, monospace" font-size="15" font-weight="600" letter-spacing="2.6" fill="#c9c7be">
+    <text x="64" y="66">DISTRICT SIX / VISUAL STUDY</text>
+    <text x="896" y="66" text-anchor="end">PLATE 01</text>
+  </g>
+  <path d="M64 90h832" stroke="#545350"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f4f1e9">
+    <text x="64" y="161" font-size="57" font-weight="700" letter-spacing="-2.5">Who can open</text>
+    <text x="64" y="222" font-size="57" font-weight="700" letter-spacing="-2.5">a memory map?</text>
+    <text x="64" y="266" font-size="22" fill="#c9c7be">From street signs and a floor map to an interactive memorial.</text>
+  </g>
+  <path d="M64 320h832" stroke="#545350"/>
+  <path d="M64 320h130m294 0h130" stroke="#e8c777" stroke-width="3"/>
+  <g font-family="Consolas, monospace" font-size="18" font-weight="700" letter-spacing="2.6" fill="#e8c777">
+    <text x="64" y="357">1994</text>
+    <text x="488" y="357">2016–2019</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f4f1e9">
+    <text x="64" y="408" font-size="31" font-weight="650">Streets exhibition</text>
+    <text x="488" y="408" font-size="31" font-weight="650">St. Mark’s mapping project</text>
+    <g font-size="20" fill="#c9c7be">
+      <text x="64" y="449">Street signs and a map</text>
+      <text x="64" y="479">inside the museum.</text>
+      <text x="488" y="449">Digitised parish records and</text>
+      <text x="488" y="479">interviews for a digital memorial.</text>
+    </g>
+  </g>
+  <path d="M64 525h832" stroke="#545350"/>
+  <g font-family="Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.1" fill="#c9c7be">
+    <text x="64" y="561">SOURCES / DISTRICT SIX MUSEUM PROJECT PAGES</text>
+    <text x="896" y="561" text-anchor="end">TIMELINE STUDY</text>
+  </g>
+</svg>

@@ -18,6 +18,15 @@ https://mbani.gumroad.com/l/CareerSwitchRoadmap?utm_source=facebook&utm_medium=o
 
 Suggested destination is MBANI Digital & Research Services on Facebook. This is a draft. No ad spend, catalog edit, discount, or publication is implied. Track actual orders and refunds in the seller dashboard. Gumroad's [Discover eligibility rules](https://gumroad.com/help/article/79-gumroad-discover) make direct promotion the immediate test for a catalog without verified sales.
 
+### Proposed addition to the free checklist page
+
+**Keep going after the checklist**
+
+- Still deciding what role to pursue? Work through the [Career Switch Roadmap](https://mbani.gumroad.com/l/CareerSwitchRoadmap?utm_source=gumroad&utm_medium=product_description&utm_campaign=job_application_checklist) for US$7.
+- Already applying and need a system to organize the search? Use the [Job Search Operations Kit](https://mbani.gumroad.com/l/jobsearchoperationskit?utm_source=gumroad&utm_medium=product_description&utm_campaign=job_application_checklist) for US$19.
+
+This is an append-only description proposal for the published Job Application Checklist at US$0+. The link tags separate this product-page route from the Facebook draft. The authenticated catalog showed that the current free description contains neither destination. Both destination product pages returned HTTP 200. The tagged links were checked locally without opening them. No Gumroad update was made.
+
 ## Website lead
 
 [RSL's WordPress project](https://jobs.wordpress.net/job/wordpress-website-developer-18/) asks for approximately six pages from supplied storyboards, branding and content. The stated budget is C$2,000–2,500. The client asks for relevant completed sites, Kadence experience, and availability.
@@ -91,6 +100,7 @@ The buyer has invited offers and has not agreed to this price or scope. A full e
 - Sent [Manicule](https://www.ycombinator.com/companies/manicule/jobs/ZyuOu4J-freelance-technical-content-writer) the [Kaggle MCP writing sample](archive/manicule-mcp-writing-sample.md) and asked for a paid outline trial that can be completed from written inputs. Shortlisted candidates may receive a paid trial. The advertised ceiling for a full article is US$400, subject to scope and agreement.
 - Sent [AUQ](https://auq.io/careers/technical-content-writer-dev-experience-ocr-experience-freelance/) a scoped editing enquiry at its advertised US$50 starting rate with the same relevant sample. Its dated listing remains in its careers index. An active assignment and price remain unconfirmed.
 - Sent [Screeps](https://docs.screeps.com/contributed/rules.html) a [tested JavaScript sample](archive/screeps-energy-role/README.md) about an upgrader's energy decisions. The published route offers US$50 on publication. Await confirmation of topic and AI assistance before writing or submitting a full guide.
+- Sent [The Contrapuntal](https://thecontrapuntal.com/disappearances-call-for-submissions/) a source-linked pitch with one [rendered District Six panel](archive/district-six-visual-pitch/README.md) for its EUR 200 visual essay call. The editors have yet to commission the piece or confirm the permitted production workflow.
 
 ## Make inventory sync lead
 
