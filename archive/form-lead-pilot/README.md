@@ -1,4 +1,4 @@
-# Website form handoff sample
+# Field Desk website form handoff sample
 
 An original, AI-assisted local demo for a one-form pilot. A basic HTML form sends a fictional email, service, and message. The local destination assigns a receipt ID and exposes the stored fields at `/leads` so the submitter can compare them with the original input.
 
@@ -21,3 +21,13 @@ playwright-cli -s=form-lead-demo close
 - The first CLI attempt failed to parse a multiline argument. The second reached the form submission, then failed because its API request used a relative URL without a base. Passing the test as a file and resolving URLs against the local page fixed both. The final run passed.
 
 The buyer's site, field mapping, permissions, CRM, and production delivery must be checked separately after scope and access are agreed.
+
+## November 10 design and browser check
+
+Field Desk uses the black and silver palette, fine rules, large two-line headline, and split layout of the [MBANI-inspired Alder Field sample](../wordpress-kadence-sample/field-guide.html). The numbered steps describe the route a test lead takes. The demo runs locally and needs no external assets.
+
+- [Desktop preview](../output/playwright/field-desk-desktop.png) and [mobile preview](../output/playwright/field-desk-mobile.png).
+- Chromium showed two columns at 768 and 1280 pixels and a single column at 320 and 390 pixels. All four widths fit without horizontal overflow. Tab reached the email field first.
+- Submitting the form returned HTTP 201 and a receipt ID. The destination contained exactly one new row with that ID and the submitted email, service, and message.
+- The invalid email, JSON body, and oversized form returned HTTP 422, 415, and 413 respectively and added no rows.
+- The first run had a favicon request return HTTP 404 after the JSON receipt opened. The loopback server now answers that request with HTTP 204. The rerun passed and reported no console errors.
