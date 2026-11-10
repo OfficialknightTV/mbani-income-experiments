@@ -55,3 +55,23 @@ The seven public Kaggle MCP verification checks passed again before sending. The
 > If the listing is still current, could you share the subject and approximate length of an article you need edited?
 >
 > Merveille Mbani
+
+## Screeps
+
+[Official contributor call](https://docs.screeps.com/contributed/rules.html). The [JavaScript fixture](screeps-energy-role/README.md) initially passed two tests and failed two. All four passed after the mode decision was corrected. Gmail verified one Sent message. The email asks about the topic and editorial AI policy. Publication, rights terms, and payment are unconfirmed.
+
+**Subject** — Screeps docs sample | Test an upgrader’s energy decisions with Node.js
+
+> Hi Screeps docs team,
+>
+> Would a short guide on testing a World upgrader’s energy decisions with Node’s built-in test runner fit your contributed articles? It would focus on deciding whether to harvest or upgrade from a stored mode and energy snapshot. I ran the fixture locally in Node.js 24 and can share the two files and the test output.
+>
+> Writing sample
+>
+> Two creeps can each carry 20 energy and need different instructions. One is still harvesting on its way to a full store. The other has started spending energy at the controller. Both carry the same amount, so the decision also needs the creep’s previous mode.
+>
+> An early version switched to upgrading as soon as the creep held any energy. The empty and full tests passed. The partially full test caught the early switch, and a five-snapshot cycle showed where it happened. Keeping the previous mode until the store is empty or full made all four tests pass.
+>
+> I used Codex to assist with the example, tests, and excerpt. Is that acceptable for contributed articles, and would you consider this topic for the US$50 payment option listed in your contributor rules? The full guide would document the exact local test commands and distinguish the mode decision from live game behavior.
+>
+> Merveille Mbani
