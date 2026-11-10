@@ -17,3 +17,41 @@ Sent one email through the route listed on the [Taufix Digital careers page](htt
 > If you have a suitable page, please send the brief and deadline and let me know whether a paid pilot would fit.
 >
 > Merveille Mbani
+
+## Technical writing applications
+
+The seven public Kaggle MCP verification checks passed again before sending. The attached [writing sample](manicule-mcp-writing-sample.md) covers the public read-only connector. Gmail returned a Sent label and a fresh exact Sent search for each email found one match. Buyer selection, assignment, and payment are unconfirmed.
+
+### Manicule
+
+[Employer's application instructions](https://www.ycombinator.com/companies/manicule/jobs/ZyuOu4J-freelance-technical-content-writer). Shortlisted applicants are offered a paid outline trial. The listed full-article ceiling is US$400. The enquiry asks for a brief that can be completed asynchronously.
+
+**Subject** — Freelance technical writer | Tested Kaggle MCP sample
+
+> Hi Manicule team,
+>
+> I’m applying for the freelance technical writing opportunity. The attached sample explains what I check after an MCP handshake on my independent Kaggle connector. I reran the verifier against the deployed public endpoint on November 10. It passed all seven checks.
+>
+> I chose this sample because it has a specific finding a developer can use. A tool can return a meaningful input error inside an HTTP 200 response. The piece follows that distinction through four public tools and explains how live search ranking can make one assertion fail while direct lookup still works. I used Codex to assist with the project, verification, and writing sample.
+>
+> If you have a developer-tool brief that can be completed from a test environment, documentation, and written technical answers, I’d be interested in a paid outline trial.
+>
+> Merveille Mbani
+
+### AUQ
+
+[Agency's freelance listing](https://auq.io/careers/technical-content-writer-dev-experience-ocr-experience-freelance/). The listing remains on the careers index and advertises editing from US$50 per article. The enquiry asks whether it has a matching assignment now.
+
+**Subject** — Freelance technical editor | Coding with LLMs sample
+
+> Hi Kirill,
+>
+> Are you still assigning freelance editing work for articles about coding with LLMs? I saw AUQ's listing and its preference for heavily guided and edited LLM drafts.
+>
+> For a first assignment, I’d be interested in editing one developer article at your advertised starting rate of US$50, subject to the draft length and scope. I can check the claims against supplied sources, rerun the examples in an agreed test environment, and return the edited draft with notes on anything that needs more evidence.
+>
+> I’ve attached one writing sample from my independent Kaggle MCP project. It explains a specific result from a live check and the limits of what that check proves. I used Codex to assist with the sample and verified the observations against the public endpoint.
+>
+> If the listing is still current, could you share the subject and approximate length of an article you need edited?
+>
+> Merveille Mbani
