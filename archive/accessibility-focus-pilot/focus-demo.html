@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Keyboard focus and a sticky footer</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 2rem 1rem; background: #000; color: #f5f5f5; font: 1rem/1.55 system-ui, sans-serif; }
+    main { max-width: 43rem; margin-inline: auto; }
+    h1 { font-size: clamp(2rem, 7vw, 3.4rem); line-height: 1.04; letter-spacing: -.045em; margin: .5em 0; }
+    p { color: #b9bbbd; }
+    .label { text-transform: uppercase; letter-spacing: .16em; font: 650 .72rem/1.4 monospace; }
+    button { min-height: 38px; padding: .3rem .7rem; font: inherit; }
+    :focus-visible { outline: 3px solid #ffdb72; outline-offset: 3px; }
+    .demo { margin-top: 1rem; }
+    .scrollport { height: 256px; overflow-y: auto; border: 1px solid #6f7276; }
+    .controls { position: relative; min-height: 380px; padding: 1rem; }
+    .target { position: absolute; inset-block-start: 207px; inset-inline-start: 1rem; }
+    .banner { position: sticky; bottom: 0; height: 64px; display: flex; align-items: center; padding-inline: 1rem; background: #272a30; border-top: 1px solid #95999f; }
+    .demo:has(#fix:checked) .scrollport { scroll-padding-block-end: 72px; }
+    .demo:has(#fix:checked) .banner { border-top-color: #ffdb72; }
+    .toggle { display: flex; align-items: center; gap: .55rem; min-height: 44px; margin-bottom: .35rem; }
+    code { color: #f5f5f5; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="label">Accessibility lab / 01</p>
+    <h1>When the footer hides focus</h1>
+    <p>Focus the first button, then press Tab. Compare the result with the spacing fix off and on. Reload between checks to reset the scroll position.</p>
+    <div class="demo">
+      <label class="toggle"><input type="checkbox" id="fix"> Apply <code>scroll-padding-block-end</code></label>
+      <div class="scrollport" role="region" aria-label="Scrollable demo">
+        <div class="controls">
+          <button type="button">Start here</button>
+          <button type="button" class="target">Next action</button>
+        </div>
+        <div class="banner">Sticky footer · 64px</div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -50,11 +50,13 @@ The page lists a contact interface. A browser connection reset prevented verific
 
 ### Accessibility quick test
 
-[The A11Y Project](https://www.a11yproject.com/write-for-us/) offers US$75 after review and publication. Its [contributor guidelines](https://www.a11yproject.com/contributing-guidelines/) describe pitching through a GitHub issue. A search for `focus obscured` returned no open issues on November 9. AI-assisted submissions still need editorial confirmation.
+[The A11Y Project](https://www.a11yproject.com/write-for-us/) offers US$75 after review and publication. Its [contributor guidelines](https://www.a11yproject.com/contributing-guidelines/) describe pitching through a GitHub issue. Repository issue searches for `sticky footer` and `focus obscured` returned no matches on November 10. The [working fixture, browser test, and before-and-after captures](archive/accessibility-focus-pilot/README.md) are ready for review. AI-assisted submissions still need editorial confirmation.
 
-**Unsent pitch**
+**Unsent public issue title** — Post: Quick test for keyboard focus hidden by a sticky footer
 
-Would a short quick test on keyboard focus disappearing behind a sticky header fit your site? I would supply a small original HTML example, steps for checking focus with Tab and Shift+Tab at narrow and wide viewport sizes, and a before-and-after comparison using CSS scroll padding. The test would cover the specific issue described in [WCAG 2.2 SC 2.4.11](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html). I plan to use Codex to assist with the example, checks, and draft. Is that acceptable under your editorial policy?
+Would a beginner-friendly quick test for keyboard focus hidden by a sticky footer fit your site? I have a small original HTML fixture where Tab focuses a button entirely behind the footer. Toggling `scroll-padding-block-end` brings the same focused button fully into view. I reproduced both states in Chromium at 390 and 1280 pixels and can provide the fixture and screenshots.
+
+The post would show how to reproduce the problem with a keyboard, how to check that the focused control is visible, and how to verify spacing when the footer changes height. It would cover the specific failure described in [WCAG 2.2 SC 2.4.11](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html). I used Codex to assist with the fixture and checks and would disclose its use in the article. Is that acceptable under your editorial policy?
 
 ## Small jobs to look for
 
