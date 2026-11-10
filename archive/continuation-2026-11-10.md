@@ -95,3 +95,19 @@ The seven public Kaggle MCP verification checks passed again before sending. The
 > https://www.districtsix.co.za/st-marks-memory-mapping-project/
 >
 > Merveille Mbani
+
+## Argot
+
+[Official contributor page](https://argot.dev/work-for-us). Two Markdown samples were attached. The first was the [MCP writing sample](manicule-mcp-writing-sample.md). The second used the [Screeps write-up](screeps-energy-role/README.md) with its two source files embedded as code blocks in place of repository links. The four local tests passed on recheck. Gmail verified one Sent match. No paid assignment is confirmed.
+
+**Subject** — Freelance developer tutorials | Two tested samples
+
+> Hi Argot team,
+>
+> Your contributor page describes building a working sample before writing the guide. Do you have a paid one-article brief that can be completed from written requirements and a test environment?
+>
+> I’ve attached two samples from independent work. The Kaggle MCP piece follows a real public endpoint through discovery, search, and a CSV preview. The Screeps piece shows a JavaScript decision that passed the obvious tests, failed on a partial load, and then passed all four tests after a small fix. It includes the complete local fixture. I used Codex to assist with the implementations and drafts and ran the checks described in each piece.
+>
+> For a first assignment I can build a small reproducible example, verify the commands, and hand over a draft with its sources and test results. If you have a brief that fits, I’d be glad to discuss the scope, fee, and timing by email.
+>
+> Merveille Mbani

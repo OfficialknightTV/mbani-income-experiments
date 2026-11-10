@@ -101,6 +101,7 @@ The buyer has invited offers and has not agreed to this price or scope. A full e
 - Sent [AUQ](https://auq.io/careers/technical-content-writer-dev-experience-ocr-experience-freelance/) a scoped editing enquiry at its advertised US$50 starting rate with the same relevant sample. Its dated listing remains in its careers index. An active assignment and price remain unconfirmed.
 - Sent [Screeps](https://docs.screeps.com/contributed/rules.html) a [tested JavaScript sample](archive/screeps-energy-role/README.md) about an upgrader's energy decisions. The published route offers US$50 on publication. Await confirmation of topic and AI assistance before writing or submitting a full guide.
 - Sent [The Contrapuntal](https://thecontrapuntal.com/disappearances-call-for-submissions/) a source-linked pitch with one [rendered District Six panel](archive/district-six-visual-pitch/README.md) for its EUR 200 visual essay call. The editors have yet to commission the piece or confirm the permitted production workflow.
+- Sent [Argot](https://argot.dev/work-for-us) two tested developer-writing samples and asked for one paid guide that can be delivered from written inputs. Its contributor intake is open and does not publish an assignment fee. Scope and fee need agreement before delivery.
 
 ## Make inventory sync lead
 
