@@ -82,7 +82,7 @@ Verify the requested file format and access before quoting. For website builds, 
 
 ## Twine website form lead
 
-[The buyer's brief](https://www.twine.net/projects/b9uvf0-searching-marketing-automation-specialist-for-web-design-marketing-automation-specialist-remote-job) asks for website lead capture and follow-up automation. It was open to offers and displayed free application access when checked. [Twine requires a signed-in account and limits free applications.](https://help.twine.net/en/article/why-cant-i-apply-to-a-job-on-twine-13aguem/)
+[The buyer's brief](https://www.twine.net/projects/b9uvf0-searching-marketing-automation-specialist-for-web-design-marketing-automation-specialist-remote-job) asks for website lead capture and follow-up automation. It now shows Closed and No longer accepting applications (checked November 19, 2026), so the prepared offer below is not to be submitted there. [Twine requires a signed-in account and limits free applications.](https://help.twine.net/en/article/why-cant-i-apply-to-a-job-on-twine-13aguem/)
 
 **Unsent proposal**
 
