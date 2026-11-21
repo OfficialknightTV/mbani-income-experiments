@@ -110,3 +110,13 @@ The buyer has invited offers and has not agreed to this price or scope. A full e
 **Unsent forum reply**
 
 Which system should be allowed to write stock, and can that system associate a stock change with the originating order ID? For a US$50 staging check, I can test one order path with two cases. The first repeats an order ID and checks for a single stock change. The second simulates a response failure after the stock update and checks whether a retry changes stock again. I would return before-and-after quantities and an exception log. I have a local AI-assisted webhook replay sample and can share it. Would that first check fit the scope and budget you have in mind?
+
+## Manual QA lead: TestAcademy.dev
+
+[Current Upwork listing](https://www.upwork.com/freelance-jobs/apply/Manual-Tester-for-TestAcademy-dev-Website-Responsive-Testing_~022123800556831171015/) is worldwide, entry level, hourly US$6–14, and posted about seven hours before the November 21 check. The buyer wants learner-flow testing, responsive layout checks, reproducible bug reports, screenshots/video, and retesting; test accounts and instructions will be supplied. It is a 1–3 month contract-to-hire role, the listing showed 50+ proposals and last viewed about one hour earlier. The public search result verified these details, but opening the full Upwork job returned HTTP 403 and the connected Upwork tool failed to start, so signed-in apply access and Connects cost are unverified. No application was submitted.
+
+**Unsent application draft**
+
+Your learner-flow and responsive checks match the browser testing in my independent Field Desk sample. I verified its form’s success and failure paths and responsive layout at four viewport sizes; it uses a local fictional-data destination, not a live client system. If selected, I can follow the supplied test-account instructions and return steps to reproduce, expected versus actual results, screenshots, browser and viewport details, and a short coverage summary. My testing would use browser tooling with AI assistance, which I would disclose. I would confirm the exact browser and device coverage before starting.
+
+The separate US$30 iOS task requires a physical iPhone, TestFlight access, and recording an in-app test purchase. The US$30 Shopify task requires Shopify Liquid/JavaScript theme work and similar project examples. Neither has a matching verified capability sample in this portfolio, so neither was pursued.
